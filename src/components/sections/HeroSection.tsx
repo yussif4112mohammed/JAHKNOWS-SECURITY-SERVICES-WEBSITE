@@ -59,8 +59,8 @@ export function HeroSection() {
         <StaggerContainer className="max-w-3xl">
           {/* Label */}
           <StaggerItem>
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-bold mb-6 tracking-widest uppercase bg-accent/20 text-accent border border-accent/30">
-              <Shield className="w-3.5 h-3.5" aria-hidden="true" />
+            <div className="flex items-center gap-2 font-bold mb-6 tracking-widest uppercase text-accent border-b-2 border-accent pb-1 w-fit text-xs">
+              <Shield className="w-4 h-4" aria-hidden="true" />
               Trusted Security Partner in Ghana
             </div>
           </StaggerItem>

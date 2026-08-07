@@ -77,7 +77,7 @@ export function AboutPreview() {
           {/* Text Side */}
           <StaggerContainer className="order-1 lg:order-2">
             <StaggerItem>
-              <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-bold mb-6 tracking-widest uppercase bg-accent/10 text-accent border border-accent/20">About Us</span>
+              <span className="section-label">About Us</span>
             </StaggerItem>
             
             <StaggerItem>

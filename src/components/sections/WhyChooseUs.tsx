@@ -23,10 +23,9 @@ export function WhyChooseUs() {
         <div className="lg:grid lg:grid-cols-12 lg:gap-16 items-start">
           {/* Left Column - Sticky Editorial Content */}
           <div className="lg:col-span-5 lg:sticky lg:top-32 mb-12 lg:mb-0">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold mb-6 tracking-widest uppercase bg-blue-100 text-brand">
-              <Award className="w-3.5 h-3.5" aria-hidden="true" />
+            <span className="section-label">
               The JAH Advantage
-            </div>
+            </span>
             
             <h3 className="text-4xl lg:text-5xl font-bold mb-6 text-slate-900 font-heading leading-[1.15]">
               Built on Trust, <br/>
