@@ -40,9 +40,9 @@ export function Navbar() {
             aria-label="JAH Security Solutions — Home"
           >
             <div
-              className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 group-hover:scale-105 bg-primary shadow-sm"
+              className="relative w-10 h-10 rounded-xl overflow-hidden transition-all duration-300 group-hover:scale-105 shadow-sm bg-primary"
             >
-              <Shield className="w-5 h-5 text-white" aria-hidden="true" />
+              <Image src="/logo.jpg" alt="JAH Security Solutions Logo" fill className="object-cover" />
             </div>
             <div>
               <span

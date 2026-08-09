@@ -32,9 +32,9 @@ export function Footer() {
           <div className="lg:col-span-1">
             <Link href="/" className="flex items-center gap-3 mb-5 group w-fit">
               <div
-                className="w-11 h-11 rounded-xl flex items-center justify-center transition-all duration-300 bg-accent text-white shadow-sm"
+                className="relative w-11 h-11 rounded-xl overflow-hidden transition-all duration-300 shadow-sm bg-accent"
               >
-                <Shield className="w-6 h-6" aria-hidden="true" />
+                <Image src="/logo.jpg" alt="JAH Security Solutions Logo" fill className="object-cover" />
               </div>
               <div>
                 <p className="font-black text-xl tracking-tight leading-tight font-heading text-white uppercase">
