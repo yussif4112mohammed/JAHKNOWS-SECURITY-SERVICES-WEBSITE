@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Menu, X, Shield, Phone } from "lucide-react";
 import { NAV_LINKS, COMPANY } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { LogoIcon } from "@/components/shared/LogoIcon";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -39,11 +40,7 @@ export function Navbar() {
             className="flex items-center gap-3 group flex-shrink-0"
             aria-label="JAH Security Solutions — Home"
           >
-            <div
-              className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 group-hover:scale-105 bg-primary shadow-sm"
-            >
-              <span className="font-heading font-black text-white text-lg tracking-tighter">JS</span>
-            </div>
+            <LogoIcon className="w-11 h-11 text-primary transition-all duration-300 group-hover:scale-105 drop-shadow-sm" />
             <div>
               <span
                 className="font-heading font-black text-xl tracking-tight leading-tight block text-primary uppercase"
