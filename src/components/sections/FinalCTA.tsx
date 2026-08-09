@@ -1,7 +1,7 @@
 import Link from "next/link";
-import { Shield, Phone, MessageCircle, ChevronRight } from "lucide-react";
+import { Phone, MessageCircle, ChevronRight } from "lucide-react";
 import { COMPANY } from "@/lib/constants";
-
+import { LogoIcon } from "@/components/shared/LogoIcon";
 export function FinalCTA() {
   return (
     <section
@@ -10,12 +10,7 @@ export function FinalCTA() {
     >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
         {/* Icon */}
-        <div
-          className="w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-8 bg-brand shadow-md"
-          aria-hidden="true"
-        >
-          <Shield className="w-10 h-10 text-white" />
-        </div>
+        <LogoIcon className="w-20 h-20 mx-auto mb-8 text-brand drop-shadow-md" aria-hidden="true" />
 
         <h2
           id="cta-heading"

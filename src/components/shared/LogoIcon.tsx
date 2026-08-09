@@ -20,7 +20,7 @@ export function LogoIcon({ className, fillColor = "currentColor", ...props }: Lo
       />
       <text 
         x="12" 
-        y="13.5" 
+        y="12.5" 
         textAnchor="middle" 
         dominantBaseline="central" 
         fontSize="9" 
