@@ -1,10 +1,9 @@
 import Link from "next/link";
-import Image from "next/image";
 import {
-  Shield,
   Phone,
   Mail,
   MapPin,
+  Clock,
   MessageCircle,
 } from "lucide-react";
 import { COMPANY, NAV_LINKS, SERVICES } from "@/lib/constants";
