@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "security solutions Accra",
     "JAH Security Solutions",
   ],
-  metadataBase: new URL("https://jahsecuritysolutions.com"),
+  metadataBase: new URL("https://www.jahsecuritygh.com"),
   openGraph: {
     title: "JAH Security Solutions — Securing What Matters Most",
     description:
