@@ -312,6 +312,13 @@ export const FAQS = [
 export const GALLERY_CATEGORIES = ["All", "CCTV", "Electric Fence", "Access Control", "Networking", "Control Room"];
 
 export const NAV_LINKS = [
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Industries", href: "/industries" },
+  { label: "Contact", href: "/contact" },
+];
+
+export const FOOTER_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },

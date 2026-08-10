@@ -6,7 +6,7 @@ import {
   Clock,
   MessageCircle,
 } from "lucide-react";
-import { COMPANY, NAV_LINKS, SERVICES } from "@/lib/constants";
+import { COMPANY, NAV_LINKS, FOOTER_LINKS, SERVICES } from "@/lib/constants";
 import { LogoIcon } from "@/components/shared/LogoIcon";
 
 const Facebook = (props: any) => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>;
@@ -72,7 +72,7 @@ export function Footer() {
               Quick Links
             </h3>
             <ul className="space-y-3">
-              {NAV_LINKS.map((link) => (
+              {FOOTER_LINKS.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-sm text-slate-400 hover:text-accent transition-colors flex items-center gap-2">
                     <span className="w-1 h-1 rounded-full bg-accent flex-shrink-0" />
