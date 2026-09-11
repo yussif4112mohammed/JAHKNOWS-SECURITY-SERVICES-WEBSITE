@@ -37,7 +37,8 @@ export default function QuotePage() {
   const onSubmit = async (data: FormData) => {
     setIsSubmitting(true);
     try {
-      await fetch("https://formsubmit.co/ajax/jahsecurity4@gmail.com", {
+      // Send to FormSubmit
+      await fetch("https://formsubmit.co/ajax/info@jahsecuritygh.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

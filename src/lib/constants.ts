@@ -2,7 +2,7 @@
 export const COMPANY = {
   name: "JAH Security Solutions",
   tagline: "Securing What Matters Most",
-  email: "jahsecurity4@gmail.com",
+  email: "info@jahsecuritygh.com",
   phones: {
     ghana: ["0551885527", "0598024371", "0201598723"],
     usa: ["+1 (480) 436-4990", "+1 (602) 901-2726"],

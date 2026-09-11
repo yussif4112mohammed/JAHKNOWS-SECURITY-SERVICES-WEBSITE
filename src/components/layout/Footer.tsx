@@ -177,14 +177,14 @@ export function Footer() {
               <p className="font-bold text-lg font-heading text-white">
                 Stay Updated with Security Tips
               </p>
-              <p className="text-sm mt-1 text-slate-400">
-                Get the latest security advice and company updates.
+              <p className="text-slate-400 text-sm mb-4 leading-relaxed">
+                Subscribe to our newsletter for security tips and exclusive offers.
               </p>
             </div>
-            <form className="flex gap-2 w-full md:w-auto" action="https://formsubmit.co/jahsecurity4@gmail.com" method="POST">
+            <form className="flex gap-2 w-full md:w-auto" action="https://formsubmit.co/info@jahsecuritygh.com" method="POST">
               <input type="hidden" name="_subject" value="New Newsletter Subscription" />
               <input type="hidden" name="_captcha" value="false" />
-              <input type="hidden" name="_next" value="http://localhost:3000/" />
+              <input type="hidden" name="_next" value="https://jahsecuritygh.com" />
               <input
                 type="email"
                 name="email"
